@@ -1,0 +1,49 @@
+{
+  "manifest_version": 2,
+  "name": "E-Rechnungsmanager Lokal",
+  "version": "1.1.2",
+  "description": "Archiviert XRechnungen, ZUGFeRD und optional PDF-Anhänge. VFS Edition von RaymundMedia.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "erechnungsmanager-lokal@local.invalid",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": [
+    "accountsRead",
+    "messagesRead",
+    "storage",
+    "menus",
+    "alarms",
+    "management",
+    "downloads",
+    "messagesUpdate",
+    "messagesTags",
+    "messagesTagsList",
+    "notifications",
+    "compose",
+    "compose.save",
+    "compose.send"
+  ],
+  "background": {
+    "scripts": [
+      "fs-client.js",
+      "invoice.js",
+      "reading.js",
+      "safety.js",
+      "background.js",
+      "advisor.js"
+    ],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_title": "E-Rechnungsmanager",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "author": "RaymundMedia",
+  "homepage_url": "https://apps.raymundmedia.de/e-rechnungsmanager-lokal/"
+}
