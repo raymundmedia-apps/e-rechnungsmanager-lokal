@@ -1,0 +1,2 @@
+c21f29694729cdd9cde140b2111f5cde76b9fb44d47725baed09665e485800e2  E-Rechnungsmanager_Lokal_1.1.2.xpi
+3dbcfc03ee5146030c18b225949fabf3c4cc2ca293b6bfc5187a2d89dda3e5dd  E-Rechnungsmanager_Quellcode_1.1.2.zip
